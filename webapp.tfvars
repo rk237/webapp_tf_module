@@ -1,0 +1,5 @@
+existing_resource_group_name = "rg-nllz-tf-tst"
+existing_vnet_name           = "vnet-syn-nllz-test-001"
+existing_subnet_name         = "snet-syn-nllz-test-001"
+azurerm_app_service_plan_name = "asp-nllz-test"
+azurerm_windows_web_app_name = "nllz-webapp-tf-test"
